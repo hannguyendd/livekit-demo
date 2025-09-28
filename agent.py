@@ -9,7 +9,7 @@ from livekit.plugins import (
     silero,
 )
 from livekit.plugins.turn_detector.multilingual import MultilingualModel
-from langgraph_adapter import LLMAdapter
+from adapters.langgraph import LLMAdapter
 from langgraph.prebuilt import create_react_agent
 
 load_dotenv(".env")
